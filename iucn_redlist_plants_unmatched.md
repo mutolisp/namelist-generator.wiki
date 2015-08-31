@@ -4,7 +4,7 @@
 
   id  |                    name                    | category | status
 ------|--------------------------------------------|----------|--------------------------------------------------------
- 7827 | *Dryopteris namegata* (黑鱗遠軸鱗毛蕨)          | DD       | tai2 查不到，需再確認
+ 7827 | *Dryopteris namegatae* (黑鱗遠軸鱗毛蕨)          | DD       | tai2 查不到，需再確認
  8238 | *Huperzia serrata* var. *myriophyllifolia* (阿里山千層塔)  | DD       | tai2 查不到，需再確認
  8074 | *Hymenophyllum alishanense* (阿里山膜蕨)       | DD       | 分類異名，併到 *H. barbatum*
  8401 | *Liparis derchiensis* (德基羊耳蒜)             | EN       | 分類異名，*Liparis japonica*
