@@ -25,7 +25,6 @@
  8680 | *Bruguiera gymnorrhiza* (紅茄苳)              | RE       | 區域性滅絕，現生資料庫沒有
  8424 | *Appendicula kotoensis* (蘭嶼竹節蘭)           | VU       | 分類異名問題
  8056 | *Crepidomanes vitiense* (斐濟假脈蕨)           | VU       | tai2 查不到，需再確認 
- 8700 | *Geum japonicum* (日本水楊梅)                  | VU       | 本資料庫尚未收錄
  8445 | *Kuhlhasseltia integrum* (綠葉旗唇蘭)          | VU       | 本資料庫尚未收錄
  8742 | *Mussaenda albiflora* (水社玉葉金花)           | VU       | 分類異名 -> Mussaenda pubescens
  8743 | *Mussaenda taiwanensis* (臺灣玉葉金花)         | VU       | 分類異名 -> Mussaenda pubescens
