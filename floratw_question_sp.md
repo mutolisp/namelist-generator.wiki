@@ -2,6 +2,8 @@
 
 [整理表單](https://docs.google.com/spreadsheets/d/1sjhqfVeG6Cqdkrc8pQ4my2ZkVarrJtYr3chbUQ_KWHY/edit#gid=1889037448)
 
+Cynodon plectostachyum (Cynodon 是陽性屬名)
+
 高山酢漿草 acetocella -> acetosella
 
 鈍葉大果漆 cuneifomis -> cuneiformis
