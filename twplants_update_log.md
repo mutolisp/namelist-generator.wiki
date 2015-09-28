@@ -1,5 +1,10 @@
 ## 臺灣維管束植物名錄清單更新記錄
 
+* 2015-09-28<br/>
+  + 更新大部分學名的作者縮寫，力求一致性
+  + 新增細葉烏歛莓
+  + 修正不少台灣植物誌的錯誤，例安息香屬(*Styrax*)應為陽性字尾，*Styrax formosana* 應為 *Styrax formosanus*
+
 * 2015-09-10<br/>
   + 更新狗尾草之中名，因為狗尾草可能意指紫草科天芹菜屬之 *Heliotropium indicum* 或是禾本科的 *Setaria viridis*，將主要名稱改為「印度天芹菜」，原禾本科的「狗尾蟲」主要名稱改為「狗尾草」。
   + 新增「日本貓兒眼睛草(*Chrysosplenium japonicum*)」，[來源](http://tai2.ntu.edu.tw/taiwania/pdf/tai.2011.56.337.pdf)
