@@ -1,5 +1,8 @@
 ## namelist-generator (NGenerator) 的 wiki
 
+### 文件 Documentation
+
+* [How-Tos](how_to)
 
 ### 名錄更新記錄
 因為物種會隨著分類學研究的更新而訂正、合併或新增，下方頁面為資料庫更動的紀錄：
